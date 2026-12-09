@@ -144,3 +144,21 @@ html, body {
     border-radius: 6px;
   }
 }
+
+.course-linkbar {
+  height: 40px;
+  display: flex;
+  align-items: end;
+  width: min(100% - 24px, 80ch + 38px);
+  margin-inline: auto;
+  padding-bottom: 4px;
+  font-size: .875rem;
+}
+.course-linkbar a {
+  color: #215367;
+  text-underline-offset: .18em;
+}
+.course-linkbar + #app {
+  height: calc(100vh - 40px);
+  height: calc(100dvh - 40px);
+}
